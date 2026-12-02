@@ -49,7 +49,7 @@ KPISklad/
 ### Installation & Running
 **Clone the repository:**
 ```
-git clone [https://github.com/megatron443/kpisklad.git](https://github.com/megatron443/kpisklad.git)
+git clone https://github.com/megatron443/kpisklad.git
 cd kpisklad
 ```
 **Build the project:**
